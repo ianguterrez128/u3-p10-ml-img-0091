@@ -1,0 +1,13 @@
+Empleado_ID,MB_Subidos_Nube_Dia,Accesos_Fuera_Horario,Etiqueta,Prediccion,Resultado
+EMP-001,45,0,0,0,Normal
+EMP-002,60,1,0,0,Normal
+EMP-003,8500,14,1,1,Posible fuga de datos
+EMP-004,9200,18,1,1,Posible fuga de datos
+EMP-005,50,0,-1,0,Normal
+EMP-006,40,0,-1,0,Normal
+EMP-007,55,1,-1,0,Normal
+EMP-008,65,0,-1,0,Normal
+EMP-009,8800,15,-1,1,Posible fuga de datos
+EMP-010,9500,20,-1,1,Posible fuga de datos
+EMP-011,8100,12,-1,1,Posible fuga de datos
+EMP-012,9000,16,-1,1,Posible fuga de datos
